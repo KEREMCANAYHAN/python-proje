@@ -1,0 +1,213 @@
+html { scroll-behavior: smooth; }
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+    color: #333;
+}
+
+header {
+    background-color: #00796b;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+header h1 { font-size: 30px; }
+nav a { color: white; text-decoration: none; margin-left: 25px; font-weight: bold; font-size: 16px; }
+nav a:hover { text-decoration: underline; }
+
+main { padding: 25px; }
+section { margin-bottom: 50px; }
+section h2 {
+    color: #00796b;
+    border-bottom: 2px solid #00796b;
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+.cards { display: flex; flex-wrap: wrap; gap: 25px; }
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    flex: 1 1 280px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+footer {
+    background-color: #00796b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 200;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.6);
+}
+.modal-content {
+    background-color: #fff;
+    margin: 5% auto;
+    padding: 30px;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 750px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.3);
+}
+.close {
+    color: #333;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.close:hover { color: red; }
+
+/* Form */
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+.submit-btn {
+    background-color: #00796b;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    display: block;
+    margin-top: 10px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+.submit-btn:hover { background-color: #004d40; transform: translateY(-2px); }
+.card a {
+    color: inherit;        /* Yazı rengini korur */
+    text-decoration: none; /* Alt çizgiyi kaldırır */
+    display: block;        /* Tüm kartı kapsar */
+}
+.card a:hover {
+    cursor: pointer;
+    transform: translateY(-3px);
+}
+.open-page-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #00796b;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+.open-page-btn:hover {
+    background-color: #004d40;
+    transform: translateY(-2px);
+}
+.cards { display: flex; flex-wrap: wrap; gap: 25px; }
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    flex: 1 1 280px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.card:hover { transform: translateY(-5px); box-shadow: 0 12px 25px rgba(0,0,0,0.25); }
+
+.open-page-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #00796b;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+/* Telefonlar için (max 768px ekran genişliği) */
+@media (max-width: 768px) {
+  body {
+    font-size: 14px; /* yazı boyutlarını küçült */
+    padding: 10px;
+  }
+
+  .container {
+    flex-direction: column; /* yan yana olan kutular alt alta gelsin */
+  }
+
+  nav ul {
+    flex-direction: column; /* menü alt alta */
+    text-align: center;
+  }
+
+  .service-card {
+    width: 100%; /* hizmet kartları tam genişlik */
+    margin-bottom: 15px;
+  }
+}
+/* Genel hizmet kutusu stili */
+.service-card {
+  background: #e0f2f1;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Mobil uyumlu düzen */
+@media (max-width: 768px) {
+  .service-card {
+    width: 100%;       /* kutular tam genişlik */
+    margin-bottom: 12px;
+    padding: 12px;
+  }
+
+  #hizmetler h2 {
+    font-size: 22px;   /* başlıkları küçült */
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  .service-card h3 {
+    font-size: 18px;
+  }
+
+  .service-card p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}
+.service-card {
+  background: #e0f2f1 !important;
+  padding: 15px !important;
+}
+
+
